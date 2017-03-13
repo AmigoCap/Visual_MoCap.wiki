@@ -18,7 +18,8 @@ Pour mener à bien ce projet nous disposerons de la plateforme AmigoCap que l’
 
 ### II Organisation 
 Nous utiliserons au cours de ce projet la méthodologie agile SCRUM consistant en une itération de sprints (d’une durée de 2 semaines). Chaque sprint commencera par sa planification et se terminera par un entretien avec notre tuteur (M. Romain Vuillemot) pour éclaircir ce qui a été fait, ce qui pourrait être amélioré et ce qu’il reste à faire. Compte tenu de la méthodologie employé, ce cahier des charges sera complété plus en détails au fur et à mesure du déroulement de chaque sprint. Voici cependant un planning (à titre prévisionnel) des tâches que nous comptons accomplir :  
-1. Préparation, Documentation sur les technos utilisées (Python, Latex, Blender…) et anticipation de la séance de capture à l’école Centrale (Amigo, Motion Capture) :  
+  
+Préparation, Documentation sur les technos utilisées (Python, Latex, Blender…) et anticipation de la séance de capture à l’école Centrale (Amigo, Motion Capture) :  
 * Intégration du groupe de l’équipe de recherche du LIRIS SICAL sur slack.  
 * Intégration du groupe AmigoCap sur gitHub pour les dépôts de code.  
 * Recherches concernant les technos utilisées (Python, Latex, Blender…).  
@@ -26,37 +27,34 @@ Nous utiliserons au cours de ce projet la méthodologie agile SCRUM consistant e
 * Création d’un Google Doc et mise-à-jour de celui existant pour y ajouter notre projet.  
 * Anticipation de la 1ère séance de capture (recherches relatives à la platefrome AmigoCap, ce qui a déjà été fait/les problèmes rencontrés par d’autres étudiants…).  
    
-2. Première prise en main du dispositif Amigo, capture de modèles 3D :  
+Première prise en main du dispositif Amigo, capture de modèles 3D :  
 * Prise en main/familiarisation avec la plateforme AmigoCap.  
 * Réalisation de plusieurs captures d’un même modèle inanimé (par exemple un cube) afin d’avoir un étalon quant à l’imprécision des mesures (voir étape 4).  
 * Capture d’un mouvement relativement simple (marche) d’un squelette humain.  
 * Capture de diverses expressions d’un visage.  
   
-3. Export vers un logiciel de modélisation  
+Export vers un logiciel de modélisation  
 * Développement d’un module capable d’exporter les données acquises vers Blender.  
   
-4. Affichage des données capturées  
+Affichage des données capturées  
 * Développement de notre propre logiciel (en Python)
 * Utilisation de la librairie python Plot.ly
 * Utilisation de la librairie javaScript D3.js  
   
-5. Elimination des imprécisions / Lissage des mouvements acquis  
+Elimination des imprécisions / Lissage des mouvements acquis  
 * Utilisation de logiciels/librairies existant(e)s de lissage des trajectoires.  
 * Se servir des données récoltées (notamment du modèle fixe) afin de créer nous-même un algorithme capable d’éliminer les imprécisions acquises à la mesure.  
 
 Le projet se déroule du 18 Janvier jusqu’au 15 Mai avec un rapport final à rendre pour le 8 Mai
 et une soutenance se déroulant le 15 Mai. Voici un calendrier prévisionnel :  
-
-| Date              |     Description                                                    |
-| :-------------:   |: -------------:                                                    |
-| 16/01 au 30/01    | Préparation, Documentation sur les technos utilisées               |
-| 30/02 au 20/02    | Première prise en main du dispositif Amigo, capture des modèles 3D |
-| 20/02 au 06/03    | Export vers un logiciel de modélisation                            |
-| 06/03 au 27/03    | Affichage des données capturées                                    |
-| A partir du 27/03 | Elimination des imprécisions / Lissage des mouvements acquis       |
-
-
-
+  
+| Date  | Description |
+| ------------- | ------------- |
+| 16/01 au 30/01  | Préparation, Documentation sur les technos utilisées  |
+| 30/02 au 20/02  | Première prise en main du dispositif Amigo, capture des modèles 3D  |
+| 20/02 au 06/03  | Export vers un logiciel de modélisation  |
+| 06/03 au 27/03  | Affichage des données capturées  |
+| A partir du 27/03  | limination des imprécisions / Lissage des mouvements acquis  |
 
 ### III Choix techniques 
 Nous pensons exporter les données acquises sous la forme de fichiers .json au format ASF/AMC. Nous obtiendrons ainsi 2 fichiers distincts (un pour le squelette de notre modèle et un autre pour ses mouvements).  
