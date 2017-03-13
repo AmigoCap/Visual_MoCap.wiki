@@ -1,0 +1,5 @@
+# Le modèle mécanique 
+## Les différents dégrées de libertés qu'un corps humain pour une marche
+
+Pour pouvoir crée un modèle fidèle d'un être humain il faut pouvoir modéliser et capturer tout les mouvement que l'ont peux faire.
+Prenons exemple sur l'analyse faite par Saifeddine ALOUI dans sa [Thèse](https://tel.archives-ouvertes.fr/tel-00951381/document), un modèle Human36 et qui est constitué de 19 segments corporels modélisés par des corps rigides (7 pour la partie basse et 12 pour la partie haute) et de 16 articulations anatomiques. Les 36 degrés de liberté, du modèle Human36 sont toutes des rotations correspondant à ces 16 articulations anatomiques: 2 cheville, 2 genou, 2 hanche, 1 thorax, 1 sternoclaviculaire, 2 épaule, 2 coude, 2 poignet et une tête. Chacune de ces articulations ont des dégrées de libertés plus ou moins limitées propre à chaque individus, en fonction de son état physique, de son age etc...
