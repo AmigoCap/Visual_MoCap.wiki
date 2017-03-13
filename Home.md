@@ -3,5 +3,13 @@
 ## Sommaire des différents éléments de recherche :
 
 
+* Les capteurs, les articulations sur un corps humain [Base d'un corps humain](https://github.com/AmigoCap/Visual_MoCap/wiki/Base-d'un-corps-humain)
 * Le rapport post capture, les explications de ce que nous allons faire [1ere Capture de données](https://github.com/AmigoCap/Visual_MoCap/wiki/1ere-capture)  
-* Le rapport après la capture, les données réellement récupérés ... 
+* Le rapport après la capture, les données réellement récupérés ... [Données capturées](https://github.com/AmigoCap/Visual_MoCap/wiki/Les-donn%C3%A9es-captur%C3%A9es-(ajouter-date))
+
+
+
+
+***
+Quelques liens : 
+[Tuto Markdown](https://blog.wax-o.com/2014/04/tutoriel-un-guide-pour-bien-commencer-avec-markdown/)
