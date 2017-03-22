@@ -79,7 +79,7 @@ Romain Vuillemot, (Simple) Data Visualization tools for Data Science
   
 **Récapitulatif des projets en cours sur la plateforme Amigo :**  
 Romain Vuillemot, Utilisation plateforme AMIGO  
-[https://docs.google.com/document/d/1cUsN2TK9Mgir3XpIWILtnybZ8FauHJrP5bpsGLRPL2s/edit#hea ding=h.nqoc8fnkdd0v](https://docs.google.com/document/d/1cUsN2TK9Mgir3XpIWILtnybZ8FauHJrP5bpsGLRPL2s/edit#hea ding=h.nqoc8fnkdd0v)  
+[https://docs.google.com/document/d/1cUsN2TK9Mgir3XpIWILtnybZ8FauHJrP5bpsGLRPL2s/edit#heading=h.nqoc8fnkdd0v](https://docs.google.com/document/d/1cUsN2TK9Mgir3XpIWILtnybZ8FauHJrP5bpsGLRPL2s/edit#heading=h.nqoc8fnkdd0v)  
   
 **Visualisation des donées:**  
 Omid Alemi, Code for the tutorial on visualizing motion capture data using D3.js  
