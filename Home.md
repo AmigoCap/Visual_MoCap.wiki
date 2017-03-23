@@ -10,7 +10,8 @@
 
 
 ***
-Quelques liens : 
+Quelques liens :  
 [Tuto Markdown](https://blog.wax-o.com/2014/04/tutoriel-un-guide-pour-bien-commencer-avec-markdown/)  
-[Amigo utilisation de la plateforme](https://docs.google.com/document/d/1cUsN2TK9Mgir3XpIWILtnybZ8FauHJrP5bpsGLRPL2s/edit#)
+[Amigo utilisation de la plateforme](https://docs.google.com/document/d/1cUsN2TK9Mgir3XpIWILtnybZ8FauHJrP5bpsGLRPL2s/edit#)  
+[Format de donnée Json](http://omid.al/d3-mocap-demo/BEA1.json)
 
